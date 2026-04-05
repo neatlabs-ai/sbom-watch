@@ -1,0 +1,7 @@
+# SBOMWATCH v1.0 — Software Bill of Materials Generator & Vulnerability Monitor
+# NEATLABS · Security 360, LLC
+#
+# Install: pip install -r requirements.txt
+
+customtkinter>=5.2.0
+openai==0.28

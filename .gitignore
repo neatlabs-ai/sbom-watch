@@ -1,0 +1,47 @@
+# SBOMWATCH — .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# SBOMWATCH local data — never commit scan history
+~/.sbomwatch/
+*.db
+*.sqlite
+
+# Exported reports
+SBOMWATCH_SW-*.html
+SBOMWATCH_SW-*.json
+sbom_SW-*.json
+EO14028_*.txt
+
+# Temp GitHub downloads
+sbomwatch_gh_*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets — belt and suspenders
+*.pem
+*.key
+secrets.json
+credentials.json
