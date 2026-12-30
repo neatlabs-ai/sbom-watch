@@ -235,7 +235,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 ## Author
 
 **Randy** — Founder, Security 360, LLC DBA NEATLABS
-Service-Disabled Veteran-Owned Small Business (SDVOSB)
+Veteran-Owned Small Business (VOSB)
 vCISO · CMMC Consultant · 28+ years federal cybersecurity
 
 → [neatlabs.ai](https://neatlabs.ai) · [github.com/neatlabs-ai](https://github.com/neatlabs-ai)
