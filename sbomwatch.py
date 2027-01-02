@@ -4,7 +4,7 @@
 ║  SBOMWATCH v1.0 — Software Bill of Materials Generator          ║
 ║  & Vulnerability Monitor                                         ║
 ║  NEATLABS · Security 360, LLC (VOSB)                           ║
-║  MIT License — github.com/neatlabs-ai/sbomwatch                ║
+║  MIT License — github.com/neatlabs-ai/sbom-watch               ║
 ╚══════════════════════════════════════════════════════════════════╝
 
   Coverage:
@@ -1369,7 +1369,7 @@ def build_html_report(scan_id, target, components):
   </table>
 </div>
 <div class="footer">
-  SBOMWATCH {VERSION}  ·  NEATLABS / Security 360, LLC (VOSB)  ·  MIT License  ·  github.com/neatlabs-ai/sbomwatch<br>
+  SBOMWATCH {VERSION}  ·  NEATLABS / Security 360, LLC (VOSB)  ·  MIT License  ·  github.com/neatlabs-ai/sbom-watch<br>
   CVE data: OSV.dev  ·  EO 14028 compliant  ·  CycloneDX 1.4  +  SPDX 2.3  exports available
 </div>
 </body></html>"""
@@ -2137,7 +2137,7 @@ class SbomWatchApp(ctk.CTk):
             ("CVE Data", "OSV.dev — Google Open Source Security (no API key required)"),
             ("SBOM Formats","CycloneDX 1.4  ·  SPDX 2.3"),
             ("Compliance","EO 14028  ·  CMMC CM.L2-3.4.6  ·  NIST SP 800-218"),
-            ("GitHub",   "github.com/neatlabs-ai/sbomwatch"),
+            ("GitHub",   "github.com/neatlabs-ai/sbom-watch"),
             ("Database", DB_PATH),
         ]:
             row = tk.Frame(info_card, bg=C["bg_card"])
@@ -2190,7 +2190,7 @@ class SbomWatchApp(ctk.CTk):
         self._sb_lbl = tk.Label(sb,
             text=f"  SBOMWATCH v1.0  ·  NEATLABS / Security 360, LLC  ·  "
                  f"MIT License  ·  CVE data: OSV.dev  ·  "
-                 f"github.com/neatlabs-ai/sbomwatch",
+                 f"github.com/neatlabs-ai/sbom-watch",
             bg=C["bg_panel"], fg=C["text_dim"], font=(C["font_ui"],14), anchor="w")
         self._sb_lbl.pack(side="left", fill="x", expand=True, padx=6)
 
