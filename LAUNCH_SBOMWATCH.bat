@@ -6,7 +6,7 @@ echo.
 echo  ╔══════════════════════════════════════════════════════════════╗
 echo  ║   SBOMWATCH v1.0  —  SBOM Generator ^& Vulnerability Monitor  ║
 echo  ║   NEATLABS  ·  Security 360, LLC  (VOSB)                   ║
-echo  ║   MIT License  ·  github.com/neatlabs-ai/sbomwatch         ║
+echo  ║   MIT License  ·  github.com/neatlabs-ai/sbom-watch        ║
 echo  ╚══════════════════════════════════════════════════════════════╝
 echo.
 echo  Coverage: Python · Node · Go · Rust · Ruby · Java · .NET · Docker · Actions
